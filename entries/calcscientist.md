@@ -2,21 +2,23 @@
 
 > **Unverified. Not for stamped or issued work. Check against the adopted code edition.**
 
+Author disclosure: submitted by the CalcScientist team.
+
 | Field | Value |
 | --- | --- |
 | Link | <https://calcscientist.com/calculators/> |
-| What it does | Free browser-based engineering calculators for electrical (40 tools), HVAC (duct sizing, dew point), fluids, steam tables, and process design with formulas, test cases, and printable reports. |
+| What it does | Free browser-based engineering calculators for electrical, HVAC (duct sizing, dew point), fluids, steam tables, and process design with documented formulas and printable reports. |
 | Area | Multi-discipline suites |
-| License | Proprietary (free to use on the web) 🔒 |
-| Platform | Web (client-side JavaScript) |
-| Setup difficulty | Easy (runs directly in a web browser; no account or installation) |
+| License | 🔒 proprietary, no public source (free to use on the web) |
+| Platform | Web (JavaScript) |
+| Setup difficulty | Easy (runs in a web browser; no account or installation) |
 | Units | SI and IP (selectable per calculator) |
-| Standard and edition | Cites IAPWS-IF97, NIST, IUPAC, and engineering handbooks per tool (see https://calcscientist.com/methodology/). |
+| Standard and edition | https://calcscientist.com/methodology/ |
 | Tier | Found |
 | Tested by | — |
 | Test date | — |
 | Version tested | Web (Dec 2026) |
-| Worked example | Documented per calculator on each page (281 test cases total); not yet independently reproduced by an awesome-mep member. |
+| Worked example | — (none reproduced by a member yet) |
 
 ## Result
 
@@ -29,10 +31,7 @@ Listed at tier **Found** until an awesome-mep member independently tests and rep
 
 ## Notes
 
-- All calculations run locally in the browser; no user inputs are sent to servers.
-- Methodology and independent Python reference check process: https://calcscientist.com/methodology/
-
-
+- Methodology: https://calcscientist.com/methodology/
 
 
 
