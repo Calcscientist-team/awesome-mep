@@ -32,26 +32,3 @@ Listed at tier **Found** until an awesome-mep member independently tests and rep
 ## Notes
 
 - Methodology: https://calcscientist.com/methodology/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
